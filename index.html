@@ -216,6 +216,21 @@ table.plain th{color:var(--mut);font-weight:600;font-size:12px;letter-spacing:.0
       <div class="note" id="sievCount"></div>
     </div>
   </div>
+
+  <div class="card">
+    <h4>▸ Terminal edition — same math, no browser</h4>
+    <p class="note">Every widget above exists as a zero-dependency Python CLI. Requires only Python 3.8+:</p>
+    <div class="lean" style="color:#a5d6ff">python prime.py digits             # the 0x0 -> 9x9 table
+python prime.py diag 20            # anti-diagonal, odds sum to 100
+python prime.py diag 21            # ...and the parity "wall"
+python prime.py mod 20             # n mod d remainder table
+python prime.py scorecard          # Neilbert's ten numbers, verdicts
+python prime.py sieve 100          # live Eratosthenes sieve
+python prime.py residue 30 7       # primes == 7 (mod 30), listed
+python prime.py check 97           # prime lab for any n
+python prime.py                    # help</div>
+    <p class="note">Colors auto-disable on pipes / <code>NO_COLOR=1</code>. Source: <code>prime.py</code> — stdlib only.</p>
+  </div>
 </section>
 
 <!-- ============ CH 1 ============ -->
